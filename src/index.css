@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  font-family: 'Archivo', -apple-system, Roboto, Helvetica, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+  /* COBA Beauty Room - Soft Color Palette */
+  --color-primary: #E8B4B8;        /* Soft Pink */
+  --color-primary-hover: #DFA4A9;
+  --color-secondary: #C8A8E9;      /* Soft Lavender */
+  --color-secondary-hover: #B897D8;
+  --color-accent: #A8D5E2;         /* Soft Sky Blue */
+  --color-accent-hover: #97C4D1;
+  --color-success: #B8E6D5;        /* Soft Mint */
+  --color-success-hover: #A7D5C4;
+  --color-warning: #F5D7A8;        /* Soft Peach */
+  --color-warning-hover: #E4C697;
+  --color-error: #F5B8B8;          /* Soft Coral */
+  --color-error-hover: #E4A7A7;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out;
+}
+
